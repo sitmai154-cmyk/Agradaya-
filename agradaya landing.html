@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Agradaya Premium Turmeric Powder – Indonesia's finest organic turmeric for B2B importers, distributors, halal F&B industry, and wellness stores in Malaysia. Halal JAKIM, HACCP, Organic certified. HS Code 0910.30.">
+<title>Premium Indonesian Turmeric Powder – Agradaya | B2B Export Malaysia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9952A;
+    --gold-light: #E8B84B;
+    --gold-pale: #FDF3DC;
+    --brown-deep: #3D1C02;
+    --brown-mid: #6B3A1F;
+    --brown-light: #A0601A;
+    --cream: #FFFDF5;
+    --white: #FFFFFF;
+    --text: #2C1A0E;
+    --text-mid: #6B4C30;
+    --text-light: #9B7A5A;
+    --green-cert: #2D6A4F;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(61,28,2,0.97);
+    backdrop-filter: blur(12px);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5vw; height: 64px;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; font-weight: 700;
+    color: var(--gold-light); letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.75); font-size: 0.85rem; font-weight: 500;
+    text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-cta {
+    background: var(--gold); color: var(--brown-deep);
+    padding: 0.5rem 1.25rem; border-radius: 4px;
+    font-weight: 600; font-size: 0.83rem; text-decoration: none;
+    letter-spacing: 0.04em; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--gold-light); }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--brown-deep) 0%, #5C2A08 55%, #8B4513 100%);
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: center; padding: 100px 5vw 60px;
+    position: relative; overflow: hidden;
+  }
+  #home::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 70% 50%, rgba(201,149,42,0.15) 0%, transparent 60%),
+      radial-gradient(ellipse at 20% 80%, rgba(201,149,42,0.08) 0%, transparent 50%);
+  }
+  #home::after {
+    content: '';
+    position: absolute; top: 0; right: 0;
+    width: 50%; height: 100%;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Ccircle cx='200' cy='200' r='180' fill='none' stroke='rgba(201,149,42,0.08)' stroke-width='1'/%3E%3Ccircle cx='200' cy='200' r='140' fill='none' stroke='rgba(201,149,42,0.06)' stroke-width='1'/%3E%3Ccircle cx='200' cy='200' r='100' fill='none' stroke='rgba(201,149,42,0.05)' stroke-width='1'/%3E%3C/svg%3E") center/cover no-repeat;
+  }
+  .hero-text { position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(201,149,42,0.15); border: 1px solid rgba(201,149,42,0.4);
+    color: var(--gold-light); font-size: 0.75rem; font-weight: 600;
+    padding: 0.35rem 0.9rem; border-radius: 2px; letter-spacing: 0.1em;
+    text-transform: uppercase; margin-bottom: 1.5rem;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero-badge::before { content: '●'; font-size: 0.5rem; }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+    font-weight: 900; line-height: 1.1;
+    color: var(--white); margin-bottom: 0.4rem;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+  h1 span { color: var(--gold-light); font-style: italic; }
+  .hero-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 1.8vw, 1.3rem);
+    color: rgba(255,255,255,0.55); font-style: italic;
+    margin-bottom: 1.5rem;
+    animation: fadeUp 0.6s 0.15s ease both;
+  }
+  .hero-desc {
+    font-size: 0.95rem; color: rgba(255,255,255,0.72); line-height: 1.7;
+    max-width: 480px; margin-bottom: 2rem;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+  .hero-tags {
+    display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.5rem;
+    animation: fadeUp 0.6s 0.25s ease both;
+  }
+  .hero-tag {
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.8); font-size: 0.8rem; font-weight: 500;
+    padding: 0.35rem 0.8rem; border-radius: 3px;
+  }
+  .hero-tag strong { color: var(--gold-light); }
+  .hero-btns {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+  .btn-primary {
+    background: var(--gold); color: var(--brown-deep);
+    padding: 0.85rem 2rem; border-radius: 4px;
+    font-weight: 700; font-size: 0.9rem; text-decoration: none;
+    letter-spacing: 0.04em; transition: all 0.2s;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,149,42,0.35); }
+  .btn-secondary {
+    border: 1px solid rgba(255,255,255,0.3); color: rgba(255,255,255,0.85);
+    padding: 0.85rem 1.8rem; border-radius: 4px;
+    font-weight: 500; font-size: 0.9rem; text-decoration: none;
+    transition: all 0.2s; display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-secondary:hover { border-color: var(--gold-light); color: var(--gold-light); }
+
+  .hero-visual {
+    position: relative; z-index: 1;
+    display: flex; justify-content: center; align-items: center;
+    animation: fadeUp 0.8s 0.15s ease both;
+  }
+  .hero-card-wrap {
+    position: relative; width: 360px; height: 360px;
+  }
+  .hero-glow {
+    position: absolute; inset: -30px;
+    background: radial-gradient(circle, rgba(201,149,42,0.25) 0%, transparent 70%);
+    border-radius: 50%; animation: pulse 3s ease-in-out infinite;
+  }
+  .hero-product-card {
+    position: relative; width: 100%; height: 100%;
+    background: linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.03));
+    border: 1px solid rgba(201,149,42,0.3);
+    border-radius: 20px; padding: 2.5rem;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  .product-icon {
+    font-size: 5rem; margin-bottom: 1rem;
+    filter: drop-shadow(0 4px 12px rgba(201,149,42,0.5));
+  }
+  .product-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; font-weight: 700;
+    color: var(--white); text-align: center; margin-bottom: 0.3rem;
+  }
+  .product-tagline {
+    font-size: 0.8rem; color: var(--gold-light); text-align: center;
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem;
+  }
+  .cert-badges {
+    display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center;
+  }
+  .cert-badge {
+    background: rgba(45,106,79,0.3); border: 1px solid rgba(45,106,79,0.6);
+    color: #6FCBA0; font-size: 0.7rem; font-weight: 600;
+    padding: 0.2rem 0.6rem; border-radius: 2px; letter-spacing: 0.06em;
+  }
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 0; margin-top: 2rem; border-top: 1px solid rgba(201,149,42,0.2);
+    width: 100%;
+  }
+  .hero-stat {
+    padding: 0.75rem 0; text-align: center;
+    border-right: 1px solid rgba(201,149,42,0.2);
+  }
+  .hero-stat:last-child { border-right: none; }
+  .stat-val { font-size: 0.75rem; font-weight: 700; color: var(--gold-light); letter-spacing: 0.05em; }
+  .stat-lab { font-size: 0.65rem; color: rgba(255,255,255,0.5); margin-top: 0.15rem; }
+
+  /* ── SECTIONS COMMON ── */
+  section { padding: 90px 5vw; }
+  .section-label {
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 700; line-height: 1.2;
+    color: var(--brown-deep); margin-bottom: 0.5rem;
+  }
+  .section-title span { color: var(--gold); font-style: italic; }
+  .section-subtitle {
+    font-size: 0.95rem; color: var(--text-mid); line-height: 1.7;
+    max-width: 600px;
+  }
+  .section-head { margin-bottom: 3.5rem; }
+
+  /* ── WHY US ── */
+  #keunggulan { background: var(--cream); }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;
+  }
+  .why-card {
+    background: var(--white);
+    border: 1px solid rgba(201,149,42,0.15);
+    border-radius: 12px; padding: 2rem;
+    transition: all 0.3s; position: relative; overflow: hidden;
+  }
+  .why-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+  }
+  .why-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(107,58,31,0.12); }
+  .why-card:hover::before { transform: scaleX(1); }
+  .why-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+  .why-micro {
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold);
+    background: var(--gold-pale); padding: 0.2rem 0.6rem;
+    border-radius: 2px; display: inline-block; margin-bottom: 0.75rem;
+  }
+  .why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; font-weight: 700;
+    color: var(--brown-deep); margin-bottom: 0.6rem;
+  }
+  .why-card p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; }
+
+  /* ── USAGE ── */
+  #penggunaan { background: var(--brown-deep); }
+  #penggunaan .section-label { color: var(--gold-light); }
+  #penggunaan .section-title { color: var(--white); }
+  #penggunaan .section-subtitle { color: rgba(255,255,255,0.65); }
+  .usage-tabs { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+  .usage-tab {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.7); padding: 0.5rem 1.2rem;
+    border-radius: 4px; font-size: 0.83rem; font-weight: 500;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .usage-tab.active, .usage-tab:hover {
+    background: rgba(201,149,42,0.2); border-color: var(--gold);
+    color: var(--gold-light);
+  }
+  .usage-content {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(201,149,42,0.2);
+    border-radius: 12px; padding: 2rem;
+  }
+  .usage-panel { display: none; }
+  .usage-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+  .usage-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; color: var(--white); margin-bottom: 0.75rem;
+  }
+  .usage-info p { font-size: 0.9rem; color: rgba(255,255,255,0.7); line-height: 1.7; margin-bottom: 1rem; }
+  .usage-boost {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(201,149,42,0.15); border: 1px solid rgba(201,149,42,0.3);
+    color: var(--gold-light); font-size: 0.8rem; font-weight: 600;
+    padding: 0.35rem 0.8rem; border-radius: 3px;
+  }
+  .usage-visual {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(201,149,42,0.15);
+    border-radius: 8px; padding: 1.5rem; text-align: center;
+  }
+  .usage-emoji { font-size: 3.5rem; margin-bottom: 0.75rem; }
+  .dosage-chip {
+    background: var(--gold); color: var(--brown-deep);
+    font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.8rem;
+    border-radius: 3px; display: inline-block;
+  }
+
+  /* ── SPECS ── */
+  #spesifikasi { background: var(--cream); }
+  .specs-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: start; }
+  .specs-table {
+    background: var(--white); border: 1px solid rgba(201,149,42,0.15);
+    border-radius: 12px; overflow: hidden;
+  }
+  .specs-table-head {
+    background: var(--brown-deep); padding: 1rem 1.5rem;
+    color: var(--white); font-weight: 600; font-size: 0.9rem;
+    letter-spacing: 0.04em;
+  }
+  .spec-row {
+    display: grid; grid-template-columns: 1fr 1.4fr;
+    border-bottom: 1px solid rgba(201,149,42,0.1);
+  }
+  .spec-row:last-child { border-bottom: none; }
+  .spec-label {
+    padding: 0.9rem 1.5rem; background: var(--gold-pale);
+    font-size: 0.83rem; font-weight: 600; color: var(--brown-mid);
+    border-right: 1px solid rgba(201,149,42,0.15);
+  }
+  .spec-val {
+    padding: 0.9rem 1.5rem; font-size: 0.88rem; color: var(--text);
+  }
+  .specs-side { display: flex; flex-direction: column; gap: 1.25rem; }
+  .spec-card {
+    background: var(--white); border: 1px solid rgba(201,149,42,0.15);
+    border-radius: 10px; padding: 1.25rem 1.5rem;
+  }
+  .spec-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem; color: var(--brown-deep); margin-bottom: 0.5rem;
+  }
+  .spec-card p { font-size: 0.85rem; color: var(--text-mid); line-height: 1.6; }
+  .cert-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+  .cert-pill {
+    background: rgba(45,106,79,0.08); border: 1px solid rgba(45,106,79,0.3);
+    color: var(--green-cert); font-size: 0.75rem; font-weight: 700;
+    padding: 0.25rem 0.7rem; border-radius: 30px;
+  }
+  .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.5rem; }
+  .price-item {
+    background: var(--gold-pale); border-radius: 6px; padding: 0.6rem 0.75rem;
+    text-align: center;
+  }
+  .price-prod { font-size: 0.72rem; color: var(--text-mid); margin-bottom: 0.2rem; }
+  .price-val { font-size: 0.95rem; font-weight: 700; color: var(--gold); }
+
+  /* ── TARGET MARKET ── */
+  #target { background: linear-gradient(160deg, #2E1A08 0%, #4A2510 100%); }
+  #target .section-label { color: var(--gold-light); }
+  #target .section-title { color: var(--white); }
+  #target .section-subtitle { color: rgba(255,255,255,0.65); }
+  .target-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .target-card {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(201,149,42,0.2);
+    border-radius: 12px; padding: 2rem; transition: all 0.3s;
+  }
+  .target-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-4px); }
+  .target-seg {
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem;
+  }
+  .target-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; color: var(--white); margin-bottom: 0.6rem;
+  }
+  .target-card p { font-size: 0.87rem; color: rgba(255,255,255,0.65); line-height: 1.7; margin-bottom: 1rem; }
+  .target-note {
+    font-size: 0.8rem; color: var(--gold-light);
+    border-top: 1px solid rgba(201,149,42,0.2); padding-top: 0.75rem;
+    font-style: italic;
+  }
+
+  /* ── TESTIMONIALS ── */
+  #testimoni { background: var(--cream); }
+  .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .testi-card {
+    background: var(--white); border: 1px solid rgba(201,149,42,0.15);
+    border-radius: 12px; padding: 1.75rem; position: relative;
+  }
+  .testi-quote {
+    font-size: 2.5rem; color: var(--gold-pale);
+    font-family: Georgia, serif; line-height: 0.8;
+    margin-bottom: 0.5rem;
+  }
+  .testi-text { font-size: 0.88rem; color: var(--text-mid); line-height: 1.75; margin-bottom: 1.25rem; font-style: italic; }
+  .testi-author { display: flex; align-items: center; gap: 0.75rem; }
+  .testi-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--brown-mid));
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; color: var(--white); font-size: 0.85rem;
+    flex-shrink: 0;
+  }
+  .testi-name { font-weight: 600; font-size: 0.88rem; color: var(--text); }
+  .testi-role { font-size: 0.78rem; color: var(--text-light); }
+
+  /* ── TRUST ── */
+  #kepercayaan { background: var(--brown-deep); }
+  #kepercayaan .section-label { color: var(--gold-light); }
+  #kepercayaan .section-title { color: var(--white); }
+  #kepercayaan .section-subtitle { color: rgba(255,255,255,0.65); }
+  .trust-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .trust-item {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(201,149,42,0.2);
+    border-radius: 10px; padding: 1.5rem; display: flex; gap: 1rem;
+  }
+  .trust-star { color: var(--gold-light); font-size: 1.1rem; flex-shrink: 0; margin-top: 2px; }
+  .trust-item h4 { font-size: 0.95rem; font-weight: 600; color: var(--white); margin-bottom: 0.4rem; }
+  .trust-item p { font-size: 0.85rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+
+  /* ── CONTACT ── */
+  #kontak {
+    background: linear-gradient(135deg, var(--gold-pale) 0%, #FFF5E0 100%);
+    text-align: center;
+  }
+  #kontak .section-title { color: var(--brown-deep); }
+  #kontak .section-subtitle { color: var(--text-mid); margin: 0 auto 2.5rem; max-width: 520px; }
+  .contact-wrap { max-width: 600px; margin: 0 auto; }
+  .contact-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .contact-info {
+    font-size: 0.85rem; color: var(--text-mid);
+  }
+  .contact-info a { color: var(--gold); font-weight: 600; text-decoration: none; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--brown-deep); color: rgba(255,255,255,0.6);
+    padding: 2.5rem 5vw;
+  }
+  .footer-inner {
+    display: flex; justify-content: space-between; align-items: start;
+    gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem;
+  }
+  .footer-brand .nav-logo { display: block; margin-bottom: 0.5rem; }
+  .footer-brand p { font-size: 0.82rem; max-width: 280px; line-height: 1.6; }
+  .footer-nav h5 { color: rgba(255,255,255,0.8); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem; }
+  .footer-nav ul { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+  .footer-nav a { font-size: 0.82rem; color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.2s; }
+  .footer-nav a:hover { color: var(--gold-light); }
+  .footer-contact p { font-size: 0.82rem; line-height: 1.7; }
+  .footer-contact a { color: var(--gold); text-decoration: none; }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 1.5rem; font-size: 0.78rem;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 0.5rem;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.05); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    #home { grid-template-columns: 1fr; text-align: center; }
+    .hero-desc { margin: 0 auto 2rem; }
+    .hero-tags { justify-content: center; }
+    .hero-btns { justify-content: center; }
+    .hero-visual { margin-top: 2rem; }
+    .why-grid, .target-grid, .testi-grid { grid-template-columns: 1fr; }
+    .trust-grid { grid-template-columns: 1fr; }
+    .specs-layout { grid-template-columns: 1fr; }
+    .usage-panel.active { grid-template-columns: 1fr; }
+    nav .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Agradaya</a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#keunggulan">Why Us</a></li>
+    <li><a href="#penggunaan">Usage</a></li>
+    <li><a href="#spesifikasi">Specifications</a></li>
+    <li><a href="#target">Target Market</a></li>
+    <li><a href="#testimoni">Testimonials</a></li>
+  </ul>
+  <a href="https://wa.me/6281234567890?text=Halo%20Agradaya%20Export%20Sales,%20kami%20tertarik%20dengan%20Kunyit%20Bubuk%20Premium%20untuk%20pasar%20Malaysia.%20Mohon%20kirimkan%20price%20list%20dan%20katalog%20ekspor." class="nav-cta" target="_blank">Get a Quote</a>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-text">
+    <div class="hero-badge">B2B Export Portal • Malaysia Market</div>
+    <h1>Premium <span>Turmeric</span><br>Powder Indonesia</h1>
+    <p class="hero-sub">Agradaya — Kunyit Bubuk Premium</p>
+    <p class="hero-desc">
+      Kunyit bubuk premium dari Perbukitan Menoreh, Yogyakarta. Kandungan kurkumin tinggi, 100% alami tanpa pengawet — bersertifikasi Halal JAKIM, HACCP, & Organik. Ideal untuk importir Malaysia, distributor herbal, industri F&B halal, dan wellness store.
+    </p>
+    <div class="hero-tags">
+      <span class="hero-tag"><strong>HS 0910.30</strong> · Kode HS Resmi</span>
+      <span class="hero-tag"><strong>Halal JAKIM</strong> · Recognized</span>
+      <span class="hero-tag"><strong>HACCP</strong> · Certified</span>
+      <span class="hero-tag"><strong>Organik</strong> · Bersertifikat</span>
+    </div>
+    <div class="hero-btns">
+      <a href="https://wa.me/6281234567890?text=Halo%20Agradaya%20Export%20Sales,%20kami%20tertarik%20dengan%20Kunyit%20Bubuk%20Premium%20untuk%20pasar%20Malaysia.%20Mohon%20kirimkan%20price%20list%20dan%20katalog%20ekspor." class="btn-primary" target="_blank">💬 Dapatkan Penawaran / Get a Quote</a>
+      <a href="#spesifikasi" class="btn-secondary">📋 Lihat Spesifikasi</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card-wrap">
+      <div class="hero-glow"></div>
+      <div class="hero-product-card">
+        <div class="product-icon">🌿</div>
+        <div class="product-name">Kunyit Bubuk Agradaya</div>
+        <div class="product-tagline">Premium Turmeric Powder</div>
+        <div class="cert-badges">
+          <span class="cert-badge">Halal JAKIM</span>
+          <span class="cert-badge">HACCP</span>
+          <span class="cert-badge">Organic</span>
+          <span class="cert-badge">FDA</span>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-val">HS 0910.30</div>
+            <div class="stat-lab">Official Code</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-val">100% Natural</div>
+            <div class="stat-lab">No Preservatives</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-val">4 Variants</div>
+            <div class="stat-lab">Available</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="keunggulan">
+  <div class="section-head">
+    <div class="section-label">Keunggulan / Why Us</div>
+    <h2 class="section-title">Mengapa <span>Agradaya?</span><br><small style="font-size:0.55em;font-weight:400;font-style:normal;color:var(--text-mid)">Why Agradaya?</small></h2>
+    <p class="section-subtitle">Kualitas premium bersertifikasi, social enterprise autentik, dan produk inovatif siap ekspor ke Malaysia. Premium certified quality, authentic social enterprise, and innovative export-ready products for Malaysia.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">✨</div>
+      <div class="why-micro">Kualitas Premium</div>
+      <h3>Kurkumin Tinggi & Proses Bersih<br><span style="font-size:0.85em;font-weight:400;color:var(--text-light)">High Curcumin & Clean Process</span></h3>
+      <p>Kandungan kurkumin tertinggi dari bahan baku pilihan Perbukitan Menoreh. Diproses higienis tanpa pengawet dan pewarna, menghasilkan turmeric powder premium yang lebih rich dibanding produk massal India maupun Vietnam. / High curcumin content from carefully selected Menoreh Highland raw materials, processed without preservatives or coloring.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🏅</div>
+      <div class="why-micro">Sertifikasi Lengkap</div>
+      <h3>Halal JAKIM & 4 Sertifikasi Ekspor<br><span style="font-size:0.85em;font-weight:400;color:var(--text-light)">Halal JAKIM & 4 Export Certifications</span></h3>
+      <p>Telah memenuhi sertifikasi Halal (JAKIM-recognized), HACCP, Organik, dan FDA Compliant. Dokumen ekspor lengkap untuk memperlancar proses bea cukai Malaysia. / Fully certified with JAKIM-recognized Halal, HACCP, Organic, and FDA compliance — complete export documentation for smooth Malaysia customs clearance.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🌱</div>
+      <div class="why-micro">Social Enterprise</div>
+      <h3>Pemberdayaan Petani Lokal<br><span style="font-size:0.85em;font-weight:400;color:var(--text-light)">Empowering Local Farmers</span></h3>
+      <p>Model bisnis social enterprise yang memberdayakan petani lokal Perbukitan Menoreh secara langsung. Narasi "From Javanese Farm to Your Table" yang autentik dan tidak dapat direplikasi kompetitor massal. / A social enterprise model directly empowering Menoreh Highland farmers — an authentic brand story unmatched by mass commodity competitors.</p>
+    </div>
+  </div>
+</section>
+
+<!-- USAGE -->
+<section id="penggunaan">
+  <div class="section-head">
+    <div class="section-label">Fleksibilitas Penggunaan / Usage Versatility</div>
+    <h2 class="section-title" style="color:var(--white);">Memperkaya <span>Kreasi Kuliner</span><br><small style="font-size:0.55em;font-weight:400;font-style:normal;color:rgba(255,255,255,0.5)">Enriching Culinary Creations</small></h2>
+    <p class="section-subtitle">Agradaya sangat serbaguna — dari dapur rumah tangga hingga industri F&B skala besar di Malaysia. / Agradaya is highly versatile — from household kitchens to large-scale F&B industries in Malaysia.</p>
+  </div>
+  <div class="usage-tabs">
+    <button class="usage-tab active" onclick="showTab('masak')">🍳 Bumbu Masak / Cooking Spice</button>
+    <button class="usage-tab" onclick="showTab('latte')">☕ Turmeric Latte</button>
+    <button class="usage-tab" onclick="showTab('suplemen')">💊 Suplemen / Supplement</button>
+    <button class="usage-tab" onclick="showTab('kosmetik')">✨ Kosmetik / Cosmetic</button>
+  </div>
+  <div class="usage-content">
+    <div class="usage-panel active" id="tab-masak">
+      <div class="usage-info">
+        <h3>Bumbu Masak & Rempah Dapur</h3>
+        <p>Kunyit Bubuk Agradaya memperkaya citarasa masakan Melayu, kari, sup, dan berbagai kreasi kuliner secara instan. Warna kuning alami yang kuat dari kurkumin tinggi memberikan visual yang menarik pada sajian. / Agradaya Turmeric Powder enriches the flavor of Malay dishes, curries, soups, and culinary creations instantly with naturally rich golden color.</p>
+        <div class="usage-boost">🌶️ Flavor Enhancement +300% vs Generic</div>
+      </div>
+      <div class="usage-visual">
+        <div class="usage-emoji">🍛</div>
+        <div style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:0.75rem;">Dosis Rekomendasi / Dosage</div>
+        <div class="dosage-chip">½ – 1 Sendok Teh / ½–1 Teaspoon per serving</div>
+      </div>
+    </div>
+    <div class="usage-panel" id="tab-latte">
+      <div class="usage-info">
+        <h3>Turmeric Latte & Golden Milk</h3>
+        <p>Tersedia dalam varian siap saji Turmeric Latte (50g) dan Herbalatte Kunyit (150g) yang café-ready. Sesuai tren golden milk yang sedang berkembang pesat di kalangan urban Malaysia, Kuala Lumpur, Penang, dan Selangor. / Available as ready-to-use Turmeric Latte (50g) and Herbalatte (150g) variants — café-ready for the golden milk trend growing rapidly in urban Malaysia.</p>
+        <div class="usage-boost">☕ Café-Ready Formula · Trending Malaysia 2026</div>
+      </div>
+      <div class="usage-visual">
+        <div class="usage-emoji">🥛</div>
+        <div style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:0.75rem;">Produk Tersedia / Available Product</div>
+        <div class="dosage-chip">Turmeric Latte 50g | Herbalatte 150g</div>
+      </div>
+    </div>
+    <div class="usage-panel" id="tab-suplemen">
+      <div class="usage-info">
+        <h3>Suplemen Kesehatan Herbal</h3>
+        <p>Kandungan kurkumin tinggi dengan sifat antioksidan, antiinflamasi, dan antibakteri alami. Cocok digunakan sebagai bahan baku industri suplemen kesehatan dan minuman fungsional halal di Malaysia. / High curcumin content with natural antioxidant, anti-inflammatory, and antibacterial properties — ideal raw material for Malaysia's halal health supplement and functional beverage industry.</p>
+        <div class="usage-boost">💊 High Curcumin · Natural & Preservative-Free</div>
+      </div>
+      <div class="usage-visual">
+        <div class="usage-emoji">🌿</div>
+        <div style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:0.75rem;">Manfaat Utama / Key Benefits</div>
+        <div class="dosage-chip">Antioksidan · Antiinflamasi · Antibakteri</div>
+      </div>
+    </div>
+    <div class="usage-panel" id="tab-kosmetik">
+      <div class="usage-info">
+        <h3>Bahan Aktif Kosmetik Herbal</h3>
+        <p>Kurkumin dari Kunyit Bubuk Agradaya digunakan sebagai bahan aktif dalam produk skincare natural (clean beauty). Sesuai tren green cosmetics yang sedang berkembang pesat di Asia Tenggara dan pasar global. / Curcumin from Agradaya Turmeric is used as an active ingredient in natural skincare (clean beauty) products — aligned with the booming green cosmetics trend in Southeast Asia.</p>
+        <div class="usage-boost">✨ Clean Beauty · Green Cosmetics Trend</div>
+      </div>
+      <div class="usage-visual">
+        <div class="usage-emoji">🧴</div>
+        <div style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:0.75rem;">Aplikasi / Application</div>
+        <div class="dosage-chip">Skincare · Mask · Body Care</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section id="spesifikasi">
+  <div class="section-head">
+    <div class="section-label">Spesifikasi / Specifications</div>
+    <h2 class="section-title">Spesifikasi <span>Produk</span><br><small style="font-size:0.55em;font-weight:400;font-style:normal;color:var(--text-mid)">Product Specifications</small></h2>
+    <p class="section-subtitle">Tersedia dalam 4 varian produk dengan sertifikasi internasional lengkap. Harga ekspor dalam USD sudah mencakup markup logistik dan sertifikasi Halal Malaysia. / Available in 4 product variants with full international certifications. Export prices in USD include logistics and Malaysia Halal certification markup.</p>
+  </div>
+  <div class="specs-layout">
+    <div>
+      <div class="specs-table">
+        <div class="specs-table-head">📋 Spesifikasi Utama / Main Specifications</div>
+        <div class="spec-row">
+          <div class="spec-label">Nama Produk / Product Name</div>
+          <div class="spec-val">Agradaya Premium Turmeric Powder (Kunyit Bubuk)</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Jenis / Type</div>
+          <div class="spec-val">Kunyit Bubuk (Turmeric Powder) — Bahan Masak, Minuman, Suplemen & Kosmetik</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Kemasan / Packaging</div>
+          <div class="spec-val">Sachet / Pouch premium (50g, 150g) · Bulk tersedia untuk industri B2B</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">MOQ / Min. Order</div>
+          <div class="spec-val">Dapat didiskusikan (Flexible) · Hubungi Export Sales untuk detail</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Lead Time / Waktu Kirim</div>
+          <div class="spec-val">Dikonfirmasi saat inquiry berdasarkan volume & jalur pengiriman (laut/udara)</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Sertifikasi / Certifications</div>
+          <div class="spec-val">Halal (JAKIM-recognized) · HACCP · Organik · FDA Compliant</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Kode HS / HS Code</div>
+          <div class="spec-val">0910.30 (Kunyit olahan / Processed Turmeric)</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Asal Bahan Baku</div>
+          <div class="spec-val">Perbukitan Menoreh, Sleman, Yogyakarta, Indonesia</div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-label">Produsen / Producer</div>
+          <div class="spec-val">PT Agraria Indonesia Berdaya (Agradaya) · agradaya.id</div>
+        </div>
+      </div>
+    </div>
+    <div class="specs-side">
+      <div class="spec-card">
+        <h4>💰 Harga Ekspor / Export Price (USD)</h4>
+        <p style="margin-bottom:0.25rem">Kurs Rp 17.734/USD · Markup ekspor 30%</p>
+        <div class="price-grid">
+          <div class="price-item">
+            <div class="price-prod">Turmeric Powder 50g</div>
+            <div class="price-val">USD 2.20</div>
+          </div>
+          <div class="price-item">
+            <div class="price-prod">Java Turmeric 50g</div>
+            <div class="price-val">USD 2.20</div>
+          </div>
+          <div class="price-item">
+            <div class="price-prod">Turmeric Latte 50g</div>
+            <div class="price-val">USD 3.67</div>
+          </div>
+          <div class="price-item">
+            <div class="price-prod">Herbalatte 150g</div>
+            <div class="price-val">USD 4.77</div>
+          </div>
+        </div>
+      </div>
+      <div class="spec-card">
+        <h4>🏆 Sertifikasi Internasional / International Certifications</h4>
+        <p>Semua sertifikasi aktif dan siap memenuhi regulasi impor pangan Malaysia. / All certifications active and ready to meet Malaysia food import regulations.</p>
+        <div class="cert-row">
+          <span class="cert-pill">✓ Halal JAKIM-recognized</span>
+          <span class="cert-pill">✓ HACCP</span>
+          <span class="cert-pill">✓ Organic</span>
+          <span class="cert-pill">✓ FDA Compliant</span>
+        </div>
+      </div>
+      <div class="spec-card">
+        <h4>📦 Market Fit Check</h4>
+        <p><strong>Penggunaan:</strong> Masakan, minuman herbal, suplemen kesehatan, kosmetik natural.<br>
+        <strong>Distribusi:</strong> Retail premium, HORECA, Distributor herbal, E-commerce (Shopee/Lazada MY).<br>
+        <strong>Adaptasi:</strong> Tidak diperlukan — sudah bersertifikasi Halal JAKIM untuk pasar Malaysia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TARGET MARKET -->
+<section id="target">
+  <div class="section-head">
+    <div class="section-label">Ideal Untuk / Ideal For</div>
+    <h2 class="section-title">Target <span>Pasar</span><br><small style="font-size:0.55em;font-weight:400;font-style:normal;color:rgba(255,255,255,0.5)">Target Market Malaysia</small></h2>
+    <p class="section-subtitle">Konsumen Muslim urban, toko organik & wellness, café premium, dan industri F&B & kosmetik halal Malaysia. / Urban Muslim consumers, organic & wellness stores, premium cafés, and Malaysia's halal F&B & cosmetic industry.</p>
+  </div>
+  <div class="target-grid">
+    <div class="target-card">
+      <div class="target-seg">Segmen Primer / Primary Segment</div>
+      <h3>🕌 Konsumen Muslim Urban<br><span style="font-size:0.8em;font-weight:400;color:rgba(255,255,255,0.6)">Urban Muslim Consumers</span></h3>
+      <p>Konsumen Muslim urban Malaysia usia 25–45 tahun, kelas menengah ke atas, aktif memilih produk halal dan alami. Fokus di Kuala Lumpur, Selangor, Penang, dan Johor Bahru. / Urban Muslim consumers aged 25–45, middle to upper class, actively choosing halal and natural products across KL, Selangor, Penang & Johor Bahru.</p>
+      <div class="target-note">Kemasan retail 50g ideal untuk konsumen individu & keluarga. / 50g retail format ideal for individual & family consumers.</div>
+    </div>
+    <div class="target-card">
+      <div class="target-seg">Target Sekunder 1 / Secondary 1</div>
+      <h3>☕ Café, Wellness & Hotel Premium<br><span style="font-size:0.8em;font-weight:400;color:rgba(255,255,255,0.6)">Café, Wellness & Premium Hotels</span></h3>
+      <p>Café wellness, health store, hotel premium, dan spa yang memanfaatkan tren turmeric latte & golden milk yang berkembang pesat di Kuala Lumpur, Selangor, dan Penang. / Wellness cafés, health stores, premium hotels, and spas capitalizing on the rapidly growing turmeric latte & golden milk trend in KL, Selangor, and Penang.</p>
+      <div class="target-note">Turmeric Latte & Herbalatte siap saji — café-ready formula. / Ready-to-use Turmeric Latte & Herbalatte — café-ready formula.</div>
+    </div>
+    <div class="target-card">
+      <div class="target-seg">Target Sekunder 2 / Secondary 2</div>
+      <h3>🏭 Industri Halal B2B<br><span style="font-size:0.8em;font-weight:400;color:rgba(255,255,255,0.6)">Halal Industry B2B</span></h3>
+      <p>Industri makanan, minuman, dan kosmetik halal Malaysia yang membutuhkan bahan baku kunyit bubuk berkualitas tinggi dan bersertifikasi untuk produksi skala besar. / Malaysia's halal food, beverage, and cosmetic industries requiring high-quality, certified turmeric powder as raw material for large-scale production.</p>
+      <div class="target-note">Bulk & kemitraan importir herbal bersertifikasi Halal Malaysia. / Bulk supply & certified halal herbal importer partnerships for Malaysia.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimoni">
+  <div class="section-head">
+    <div class="section-label">Testimoni / Testimonials</div>
+    <h2 class="section-title">Apa Kata <span>Mereka?</span><br><small style="font-size:0.55em;font-weight:400;font-style:normal;color:var(--text-mid)">What Do They Say?</small></h2>
+    <p class="section-subtitle">Umpan balik dari pelaku bisnis dan konsumen setia produk Agradaya. / Real feedback from business owners and loyal Agradaya consumers.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">"Kunyit Bubuk Agradaya adalah bahan wajib di café kami. Warna kuningnya sangat kuat dan alami, rasa kurkuminnya autentik — tidak seperti turmeric powder biasa. Tamu kami selalu memuji golden milk kami!" / "Agradaya Turmeric Powder is a must in our café. The color is naturally vibrant, the curcumin flavor is authentic — unlike generic turmeric powder. Our guests always compliment our golden milk!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">FS</div>
+        <div>
+          <div class="testi-name">Farah Syuhada</div>
+          <div class="testi-role">Pemilik Café Wellness, Kuala Lumpur / Wellness Café Owner, KL</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">"Sebagai importir produk herbal, saya sangat teliti dengan sertifikasi. Agradaya memiliki Halal JAKIM, HACCP, dan Organik — semua yang dibutuhkan untuk pasar Malaysia. Kualitasnya konsisten dari setiap pengiriman." / "As a herbal product importer, I am very strict about certifications. Agradaya has Halal JAKIM, HACCP, and Organic — everything needed for Malaysia's market. Quality is consistent across every shipment."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">AK</div>
+        <div>
+          <div class="testi-name">Ahmad Kamaruddin</div>
+          <div class="testi-role">Importir Produk Herbal, Selangor / Herbal Product Importer, Selangor</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">"Kami menggunakan Kunyit Bubuk Agradaya sebagai bahan baku produk suplemen kami. Kandungan kurkuminnya sangat tinggi dan konsisten, sesuai standar produksi kami. Kisah pemberdayaan petani lokalnya juga menjadi nilai jual tambahan." / "We use Agradaya Turmeric Powder as raw material for our supplements. Curcumin content is high and consistent, meeting our production standards. The local farmer empowerment story is also an added selling point."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">NR</div>
+        <div>
+          <div class="testi-name">Nurul Rashidah</div>
+          <div class="testi-role">Manajer Produksi, Industri Suplemen Halal / Production Manager, Halal Supplement Industry</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section id="kepercayaan">
+  <div class="section-head">
+    <div class="section-label">Faktor Kepercayaan / Trust Factors</div>
+    <h2 class="section-title">Kepercayaan <span>Kualitas</span><br><small style="font-size:0.55em;font-weight:400;font-style:normal;color:rgba(255,255,255,0.5)">Quality Trust Factors</small></h2>
+    <p class="section-subtitle">Kami berkomitmen membangun kemitraan B2B yang tepercaya dengan jaminan kualitas premium dan kelengkapan dokumen ekspor. / We are committed to building trusted B2B partnerships with premium quality assurance and complete export documentation.</p>
+  </div>
+  <div class="trust-grid">
+    <div class="trust-item">
+      <div class="trust-star">★</div>
+      <div>
+        <h4>Kualitas Terbukti / Proven Quality</h4>
+        <p>Dibuat dari kunyit pilihan Perbukitan Menoreh, kandungan kurkumin tertinggi, diproses higienis tanpa pengawet & pewarna. / Made from selected Menoreh Highland turmeric with highest curcumin content, processed hygienically without preservatives or coloring.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-star">★</div>
+      <div>
+        <h4>Sertifikasi Halal JAKIM / Halal JAKIM Certification</h4>
+        <p>Sertifikasi Halal diakui resmi oleh JAKIM Malaysia — syarat regulasi utama untuk mayoritas konsumen Muslim Malaysia. / Halal certification officially recognized by Malaysia's JAKIM — the primary regulatory requirement for Malaysia's Muslim majority consumers.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-star">★</div>
+      <div>
+        <h4>Social Enterprise Autentik / Authentic Social Enterprise</h4>
+        <p>Setiap pembelian berkontribusi langsung pada pemberdayaan petani lokal Perbukitan Menoreh — nilai yang semakin diapresiasi konsumen global. / Every purchase directly contributes to empowering local Menoreh Highland farmers — a value increasingly appreciated by global ethical consumers.</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-star">★</div>
+      <div>
+        <h4>Kesiapan Ekspor / Export Readiness</h4>
+        <p>Dokumen ekspor lengkap, sertifikasi internasional aktif (HACCP, Organic, FDA), dan produk inovatif (Herbalatte & Turmeric Latte) yang siap masuk pasar premium Malaysia. / Complete export documentation, active international certifications, and innovative products ready for Malaysia's premium market.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontak">
+  <div class="section-label" style="color:var(--gold);">Hubungi Kami / Contact Us</div>
+  <h2 class="section-title" style="color:var(--brown-deep);text-align:center;">Hubungi Export Sales <span>Agradaya</span><br><small style="font-size:0.5em;font-weight:400;font-style:normal;color:var(--text-mid)">Contact Our Export Sales Team</small></h2>
+  <div class="contact-wrap">
+    <p class="section-subtitle">Minta price list ekspor FOB/CIF, diskusikan MOQ & lead time, dan dapatkan katalog produk ekspor lengkap kami untuk pasar Malaysia. / Request FOB/CIF export price lists, discuss MOQ & lead time, and receive our full export product catalog for the Malaysia market.</p>
+    <div class="contact-btns">
+      <a href="https://wa.me/6281234567890?text=Halo%20Agradaya%20Export%20Sales,%20kami%20tertarik%20dengan%20Kunyit%20Bubuk%20Premium%20untuk%20pasar%20Malaysia.%20Mohon%20kirimkan%20price%20list%20dan%20katalog%20ekspor." class="btn-primary" target="_blank">💬 Dapatkan Penawaran / Get a Quote (WhatsApp)</a>
+      <a href="mailto:info@agradaya.id" class="btn-secondary" style="color:var(--brown-mid);border-color:rgba(107,58,31,0.3);">✉ Email Inquiry</a>
+    </div>
+    <div class="contact-info">
+      Export Sales WA: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a> &nbsp;|&nbsp;
+      Website: <a href="https://agradaya.id" target="_blank">agradaya.id</a> &nbsp;|&nbsp;
+      Instagram: <a href="https://instagram.com/agradaya.id" target="_blank">@agradaya.id</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">Agradaya</a>
+      <p>Portal ekspor B2B Kunyit Bubuk Premium Indonesia untuk pasar Malaysia. / Indonesia's Premium Turmeric Powder B2B Export Portal for Malaysia Market.</p>
+    </div>
+    <div class="footer-nav">
+      <h5>Navigasi / Navigation</h5>
+      <ul>
+        <li><a href="#home">Beranda / Home</a></li>
+        <li><a href="#keunggulan">Keunggulan / Why Us</a></li>
+        <li><a href="#spesifikasi">Spesifikasi / Specs</a></li>
+        <li><a href="#target">Target Pasar / Market</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h5 style="color:rgba(255,255,255,0.8);font-size:0.85rem;font-weight:600;margin-bottom:0.75rem;">Kantor Pusat / Headquarters</h5>
+      <p>PT Agraria Indonesia Berdaya<br>Sleman, Yogyakarta, Indonesia<br>
+      <a href="https://agradaya.id" target="_blank">agradaya.id</a> &nbsp;|&nbsp;
+      <a href="https://instagram.com/agradaya.id" target="_blank">@agradaya.id</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 PT Agraria Indonesia Berdaya · Agradaya. Hak Cipta Dilindungi. / All Rights Reserved.</span>
+    <span style="font-style:italic;color:rgba(255,255,255,0.4)">From Javanese Farm to Your Table 🌿</span>
+  </div>
+</footer>
+
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.usage-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.usage-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.why-card, .target-card, .testi-card, .trust-item, .spec-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
